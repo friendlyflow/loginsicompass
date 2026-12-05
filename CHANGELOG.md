@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.5
+
+Built on sicompass-ui 0.2.7.
+
+- A reduce motion checkbox, after shoulder-surfing protection. It is shared with the app and the superkey like the other accessibility settings, and holds every animation still.
+
 ## 0.2.4
 
 Built on sicompass-ui 0.2.5.
