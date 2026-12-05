@@ -36,6 +36,7 @@ login-setting-font-scale = font scale
 login-setting-color-scheme = color scheme
 login-setting-language = language
 login-setting-shoulder-surfing = shoulder-surfing protection (blank screen)
+login-setting-reduce-motion = reduce motion (animations hold still)
 
 login-color-dark = dark
 login-color-light = light

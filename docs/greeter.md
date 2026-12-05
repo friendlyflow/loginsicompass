@@ -43,6 +43,7 @@ are typed, and Ctrl+F does nothing.
 +R color scheme [dark]
 +R language [English]
 -  shoulder-surfing protection (blank screen)
+-  reduce motion (animations hold still)
 -  loginsicompass version: 0.2.0
 ```
 
@@ -127,8 +128,9 @@ same way, so a nested run reproduces it.
 ## Settings and the screen reader
 
 The rows under the clock are the app's accessibility settings, minus the
-update check: screen reader, font scale, color scheme, language and
-shoulder-surfing protection. They use the app's own keys and wording.
+update check: screen reader, font scale, color scheme, language,
+shoulder-surfing protection and reduce motion. They use the app's own keys and
+wording.
 
 - **Saved** to `/var/lib/sicompass/accessibility.json`, a flat object holding
   only what was chosen. It is one object for the whole machine, shared both
@@ -212,6 +214,7 @@ optional, and nothing writes it at runtime.
 | `colorScheme` | `"dark"`, `"light"` |
 | `language` | `"en-US"`, `"nl-BE"`, `"fr-BE"`, `"de-BE"` |
 | `shoulderSurfingProtection` | `true`, `false` |
+| `reduceMotion` | `true`, `false` |
 
 On NixOS, `services.desicompass.accessibility.*` writes it. Anywhere else, write
 it by hand (or ship it in the distribution's package):

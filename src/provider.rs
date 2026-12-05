@@ -47,7 +47,7 @@ use sicompass_sdk::provider::Provider;
 use sicompass_sdk::tags;
 use sicompass_ui::accessibility::{
     COLOR_SCHEMES, FONT_SCALES, KEY_COLOR_SCHEME, KEY_FONT_SCALE, KEY_LANGUAGE, KEY_SCREEN_READER,
-    KEY_SHOULDER_SURFING, LANGUAGES,
+    KEY_REDUCE_MOTION, KEY_SHOULDER_SURFING, LANGUAGES,
 };
 use sicompass_ui::registry::SettingsQueue;
 use zeroize::Zeroizing;
@@ -538,6 +538,10 @@ impl LoginProvider {
             t("login-setting-shoulder-surfing"),
             self.settings.shoulder_surfing_protection(),
         ));
+        out.push(Self::checkbox(
+            t("login-setting-reduce-motion"),
+            self.settings.reduce_motion(),
+        ));
 
         // Last, like the version lines on the app's settings page.
         out.push(FfonElement::Str(format!(
@@ -673,8 +677,10 @@ impl Provider for LoginProvider {
             // Announced by the host once it knows whether the screen reader
             // actually started.
             self.change_setting(KEY_SCREEN_READER, value);
-        } else if label == t("login-setting-shoulder-surfing")
-            && self.change_setting(KEY_SHOULDER_SURFING, value)
+        } else if (label == t("login-setting-shoulder-surfing")
+            && self.change_setting(KEY_SHOULDER_SURFING, value))
+            || (label == t("login-setting-reduce-motion")
+                && self.change_setting(KEY_REDUCE_MOTION, value))
         {
             let state = t(if checked { "login-on" } else { "login-off" });
             self.announcement = Some(t_with(
@@ -997,7 +1003,7 @@ mod tests {
         assert_eq!(labels(&inside), vec!["<checked>Desicompass", "COSMIC"]);
 
         p.pop_path();
-        assert_eq!(p.fetch().len(), 14, "back to the whole page");
+        assert_eq!(p.fetch().len(), 15, "back to the whole page");
     }
 
     #[test]
@@ -1500,12 +1506,13 @@ mod tests {
             l[c + 5],
             "<checkbox>shoulder-surfing protection (blank screen)"
         );
+        assert_eq!(l[c + 6], "<checkbox>reduce motion (animations hold still)");
         assert_eq!(
-            l[c + 6],
+            l[c + 7],
             format!("loginsicompass version: {}", env!("CARGO_PKG_VERSION")),
             "the version is the last row"
         );
-        assert_eq!(l.len(), c + 7);
+        assert_eq!(l.len(), c + 8);
     }
 
     #[test]
@@ -1565,6 +1572,21 @@ mod tests {
         assert!(!p.settings.screen_reader());
         let l = labels(&p.fetch());
         assert!(l.contains(&"<checkbox>screen reader".to_owned()), "{l:?}");
+    }
+
+    #[test]
+    fn ticking_reduce_motion_is_saved_queued_and_said() {
+        let mut p = two_users();
+        p.on_checkbox_change("reduce motion (animations hold still)", true);
+        assert_eq!(
+            drain(&p),
+            vec![("reduceMotion".to_owned(), "true".to_owned())]
+        );
+        assert!(p.settings.reduce_motion());
+        assert_eq!(
+            p.take_announcement().as_deref(),
+            Some("reduce motion (animations hold still): on")
+        );
     }
 
     #[test]

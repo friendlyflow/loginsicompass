@@ -88,6 +88,10 @@ impl Settings {
         self.resolved().shoulder_surfing_protection.unwrap_or(false)
     }
 
+    pub fn reduce_motion(&self) -> bool {
+        self.resolved().reduce_motion.unwrap_or(false)
+    }
+
     /// Record a choice and save it. Returns false, changing nothing, for an
     /// unknown key or an invalid value. A failure to save is logged and
     /// otherwise ignored: the choice still applies for this run.

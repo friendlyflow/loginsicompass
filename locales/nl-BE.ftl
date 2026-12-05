@@ -31,6 +31,7 @@ login-setting-font-scale = tekstgrootte
 login-setting-color-scheme = kleurenschema
 login-setting-language = taal
 login-setting-shoulder-surfing = schermbescherming (blanco scherm)
+login-setting-reduce-motion = beweging beperken (animaties staan stil)
 
 login-color-dark = donker
 login-color-light = licht

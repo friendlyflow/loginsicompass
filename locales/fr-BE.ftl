@@ -31,6 +31,7 @@ login-setting-font-scale = taille du texte
 login-setting-color-scheme = jeu de couleurs
 login-setting-language = langue
 login-setting-shoulder-surfing = protection contre l'espionnage (écran vide)
+login-setting-reduce-motion = réduire les animations (elles restent immobiles)
 
 login-color-dark = foncé
 login-color-light = clair

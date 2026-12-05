@@ -246,6 +246,7 @@ pub fn run(opts: &Options) -> Result<bool, String> {
     let font_scale = settings.font_scale_value();
     let light = settings.color_scheme() == "light";
     let privacy_blank = settings.shoulder_surfing_protection();
+    let reduce_motion = settings.reduce_motion();
 
     // No greetd is not fatal: the UI still comes up, which is what makes it
     // possible to run the greeter nested during development.
@@ -295,6 +296,7 @@ pub fn run(opts: &Options) -> Result<bool, String> {
         PaletteTheme::Dark
     };
     app.renderer.privacy_blank = privacy_blank;
+    app.renderer.reduce_motion = reduce_motion;
     app.renderer.a11y_refocus_on_move = screen_reader_started;
     // The page is all there is: no "Sign in" row above it to climb to, and no
     // parent line naming it. `login-provider-name` stays the window title.
