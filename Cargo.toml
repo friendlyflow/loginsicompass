@@ -3,7 +3,7 @@
 # an .rpm (see below), never through crates.io.
 publish = false
 name = "loginsicompass"
-version = "0.2.5"
+version = "0.2.6"
 edition = "2024"
 license = "GPL-3.0-only"
 description = "The accessible greetd login screen for sicompass"
@@ -114,7 +114,7 @@ clap = { version = "4", features = ["derive"] }
 # `tag = "vX.Y.Z"` at a release. Keep `sicompass-sdk` at the version
 # sicompass-ui requires, or cargo builds two copies of it.
 sicompass-sdk = "0.9.18"
-sicompass-ui = { git = "https://github.com/friendlyflow/sicompass-ui", tag = "v0.2.7" }
+sicompass-ui = { git = "https://github.com/friendlyflow/sicompass-ui", tag = "v0.2.8" }
 
 # Wiping the password buffer once it has been handed to greetd. See the
 # module docs in src/provider.rs for what this does and does not buy.

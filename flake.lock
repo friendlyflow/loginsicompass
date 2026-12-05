@@ -48,16 +48,16 @@
         ]
       },
       "locked": {
-        "lastModified": 1796480920,
-        "narHash": "sha256-Fx+R+WSacinvG1P5oLcD2etV7yDSmG469tMXU/76W8E=",
+        "lastModified": 1796486488,
+        "narHash": "sha256-6CkQ1ibq02gWi5BRay8woLv7etfo9MNxwbScDUtwjHQ=",
         "owner": "friendlyflow",
         "repo": "sicompass-ui",
-        "rev": "4a20eb3cf35d227033f0ac0ae4cda05b950546c5",
+        "rev": "2646087e66b5b5b542679324fa0b62b28bd34329",
         "type": "github"
       },
       "original": {
         "owner": "friendlyflow",
-        "ref": "v0.2.7",
+        "ref": "v0.2.8",
         "repo": "sicompass-ui",
         "type": "github"
       }

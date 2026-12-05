@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.6
+
+Built on sicompass-ui 0.2.8.
+
+- The login screen draws only when something changed: a key, the mouse, the caret blinking, and at least once a second. In between it sleeps until input comes, so while it waits it uses next to no processor time.
+
 ## 0.2.5
 
 Built on sicompass-ui 0.2.7.
