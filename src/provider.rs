@@ -46,8 +46,8 @@ use sicompass_sdk::ffon::FfonElement;
 use sicompass_sdk::provider::Provider;
 use sicompass_sdk::tags;
 use sicompass_ui::accessibility::{
-    COLOR_SCHEMES, FONT_SCALES, KEY_COLOR_SCHEME, KEY_FONT_SCALE, KEY_LANGUAGE, KEY_SCREEN_READER,
-    KEY_REDUCE_MOTION, KEY_SHOULDER_SURFING, LANGUAGES,
+    COLOR_SCHEMES, FONT_SCALES, KEY_COLOR_SCHEME, KEY_FONT_SCALE, KEY_LANGUAGE, KEY_REDUCE_MOTION,
+    KEY_SCREEN_READER, KEY_SHOULDER_SURFING, LANGUAGES,
 };
 use sicompass_ui::registry::SettingsQueue;
 use zeroize::Zeroizing;
