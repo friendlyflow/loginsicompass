@@ -114,7 +114,7 @@ clap = { version = "4", features = ["derive"] }
 # `tag = "vX.Y.Z"` at a release. Keep `sicompass-sdk` at the version
 # sicompass-ui requires, or cargo builds two copies of it.
 sicompass-sdk = "0.9.21"
-sicompass-ui = { git = "https://github.com/friendlyflow/sicompass-ui", rev = "4b3a3c6bdffb2fce044cc7ebb1a8d388ddc16614" }
+sicompass-ui = { git = "https://github.com/friendlyflow/sicompass-ui", rev = "110b45eaa8ae874e80dd7d9335459daff2721730" }
 
 # Wiping the password buffer once it has been handed to greetd. See the
 # module docs in src/provider.rs for what this does and does not buy.
