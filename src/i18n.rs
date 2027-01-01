@@ -25,6 +25,21 @@ pub const MANUAL: sicompass_ui::ManualText = sicompass_ui::ManualText {
     lines: 17,
 };
 
+/// The modes the login screen has, which Ctrl+Shift+M explains: sicompass-ui's lines for
+/// them, in this order. None for a mode it lacks (commands, tabs, trash, a terminal).
+pub const MODES: &[&str] = &[
+    "general",
+    "insert",
+    "search",
+    "extended-search",
+    "input-search",
+    "scroll",
+    "scroll-search",
+    "manual",
+    "meta",
+    "modes-manual",
+];
+
 /// Register the bundles. Idempotent, so every entry point (and every test) can
 /// call it without caring whether another already has.
 pub fn init() {
@@ -108,6 +123,18 @@ mod tests {
             {
                 panic!("{locale}.ftl:\n{faults}");
             }
+        }
+    }
+
+    /// Every mode of `MODES` is one sicompass-ui has a line for.
+    #[test]
+    fn every_mode_has_a_line() {
+        for id in MODES {
+            assert!(
+                sicompass_ui::app_state::MODES_MANUAL.contains(id),
+                "no mode is called {id}"
+            );
+            assert!(!sicompass_ui::app_state::modes_manual_line(id).is_empty());
         }
     }
 

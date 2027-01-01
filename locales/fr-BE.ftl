@@ -83,6 +83,6 @@ login-manual-11 = La ligne avec la date et l'heure est l'horloge. C'est du texte
 login-manual-12 = Les lignes sous l'horloge sont des réglages. Lecteur d'écran allume ou éteint le lecteur d'écran. La protection contre l'espionnage vide l'écran, et les touches et le lecteur d'écran continuent de marcher.
 login-manual-13 = Taille du texte agrandit ou réduit le texte, jeu de couleurs choisit sombre ou clair, et langue change la langue de cet écran. Ce sont des groupes de choix, et votre choix est gardé.
 login-manual-14 = Mode recherche : appuyez sur f et tapez pour réduire la liste. Entrée va à la correspondance et Échap annule. Ctrl+F cherche partout, aussi dans les choix à l'intérieur des groupes.
-login-manual-15 = Appuyez sur m pour entendre chaque touche qui marche sur la ligne où vous êtes, et sur s pour lire toute la liste comme une seule page. Ctrl+W dit où vous êtes.
+login-manual-15 = Appuyez sur Ctrl+M pour entendre chaque touche qui marche sur la ligne où vous êtes, sur Ctrl+Maj+M pour entendre à quoi sert chaque mode, et sur s pour lire toute la liste comme une seule page. Ctrl+W dit où vous êtes.
 login-manual-16 = Souris : un clic utilise une ligne tout de suite. Un clic sur le champ du mot de passe commence la saisie à cet endroit, et un clic droit équivaut à Échap. Un écran tactile marche de la même façon.
 login-manual-17 = Le mode manuel du débutant est cette liste. Échap vous ramène à l'écran de connexion, et Tab rouvre le manuel.

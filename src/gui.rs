@@ -303,6 +303,8 @@ pub fn run(opts: &Options) -> Result<bool, String> {
     app.renderer.single_page = true;
     // Tab opens the login screen's own manual, not the app's.
     app.renderer.manual = crate::i18n::MANUAL;
+    // And Ctrl+Shift+M names only the modes it has.
+    app.renderer.modes_manual = crate::i18n::MODES;
 
     // Land the cursor on the password field.
     let mut id = IdArray::new();

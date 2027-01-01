@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Ctrl+M lists the keys that work on the line you are on. It was `m`. Ctrl+Shift+M lists what each mode of the login screen is for.
+
 ## 0.2.6
 
 Built on sicompass-ui 0.2.8.
