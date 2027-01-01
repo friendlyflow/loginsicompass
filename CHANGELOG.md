@@ -1,8 +1,14 @@
 # Changelog
 
-## Unreleased
+## 0.2.7
+
+Built on sicompass-ui 0.2.14.
 
 - Ctrl+M lists the keys that work on the line you are on. It was `m`. Ctrl+Shift+M lists what each mode of the login screen is for.
+- Every key in a field says what it did: Up, Down, Delete and the keys that select too. A typed key is heard once, whatever Orca's echo is set to, and a password says a `*` for each character.
+- On a desktop that lets Orca hear the keyboard, the field you type in is a real text field to Orca, so its own echo by character, word and sentence works. A password is never handed over.
+- The mark before a row is said, and shown in braille, by its letters: `ra` for the arrow right, nothing for the dash, and `la` before the name of a group. An empty row says "blank".
+- Colours show as they are written. They were too light. The field you type in has a border instead of a filled block.
 
 ## 0.2.6
 
